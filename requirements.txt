@@ -1,0 +1,16 @@
+# No external dependencies required!
+# This project uses only Python standard library
+
+# Python 3.7+ required for:
+# - socket (networking)
+# - threading (concurrency)
+# - json (data serialization)
+# - heapq (priority queue for A*)
+# - collections (data structures)
+# - enum (enumerations)
+# - typing (type hints)
+# - unittest (testing)
+# - time (timing)
+# - os (file operations)
+
+# Recommended Python version: 3.8+
